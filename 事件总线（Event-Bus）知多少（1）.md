@@ -499,6 +499,6 @@ public void ThrowHook(FishingMan man)
 
 -----
 # 参考资料
-> [ABP EventBus](https://github.com/aspnetboilerplate/aspnetboilerplate/tree/dev/src/Abp/Events/Bus)
-> [DDD~领域事件与事件总线](http://www.cnblogs.com/lori/p/3476703.html)
-> [DDD事件总线的实现](http://www.cnblogs.com/dehai/p/4887998.html)
+[ABP EventBus](https://github.com/aspnetboilerplate/aspnetboilerplate/tree/dev/src/Abp/Events/Bus)
+[DDD~领域事件与事件总线](http://www.cnblogs.com/lori/p/3476703.html)
+[DDD事件总线的实现](http://www.cnblogs.com/dehai/p/4887998.html)
